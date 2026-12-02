@@ -4,7 +4,7 @@ A fun and interactive memory game built using **HTML, CSS, and JavaScript**. Tes
 
 ## 🚀 Live Demo
 
-[Play Simon Says Game](YOUR_DEPLOYED_WEBSITE_LINK)
+https://simonsaysgame.vercel.app
 
 ## About the Game
 
